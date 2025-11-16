@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Moussa</title>
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-container">
+            <div class="logo">Moussa Gningue</div>
+            <nav class="bar-nav">
+                <ul>
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#apropos">À propos</a></li>
+                    <li><a href="#projets">Projets</a></li>
+                    <li><a href="#competences">Compétences</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+
+    <!-- Section Accueil -->
+    <section id="accueil" class="moise">
+        <div class="moise-inner">
+            <div class="moise-text">
+                <h1>Je suis Moussa, Développeur en devenir</h1>
+                <p>Passionné par le web et le design !</p>
+                <a href="#projets" class="btn">Voir mes projets</a>
+            </div>
+            <div class="moise-photo placeholder-photo" aria-label="Photo de profil">
+                <img src="Image1.png" alt="Photo de Moussa">
+            </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Section À propos -->
+    <section id="apropos" class="about">
+        <h2>À propos</h2>
+        <div class="about-inner">
+            <div class="about-photo placeholder-photo" aria-label="Photo à propos"></div>
+            <div class="about-text">
+                <p>Je m'appelle Moussa, passionné par la création de sites web modernes et interactifs.</p>
+                <p>Je suis actuellement étudiant en développement web, et je cherche à améliorer mes compétences en JavaScript, HTML et CSS.</p>
+                <p>J'adore transformer mes idées en projets concrets et expérimenter avec les nouvelles technologies.</p>
+                <a href="cv.pdf" download class="btn-download">Télécharger mon CV</a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Section Projets -->
+    <section id="projets">
+        <h2>Mes Projets</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Mini-jeu JavaScript</h3>
+                <p>Un mini-jeu interactif utilisant les événements DOM.</p>
+                <button class="btn">Voir</button>
+            </div>
+            <div class="card">
+                <h3>Site vitrine</h3>
+                <p>Un site vitrine moderne avec HTML & CSS.</p>
+                <button class="btn">Voir</button>
+            </div>
+            <div class="card">
+                <h3>Application PHP</h3>
+                <p>Un petit projet backend avec PHP.</p>
+                <button class="btn">Voir</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Compétences -->
+    <section id="competences" class="skills-section">
+        <h2>Mes Compétences</h2>
+        <div class="skills-grid">
+            <div class="skills-block soft">
+                <h3>Soft Skills</h3>
+                <ul class="bars">
+                    <li><span>Gestion de projet</span><div class="bar"><div class="fill" style="width: 85%"></div></div></li>
+                    <li><span>Résolution de problème</span><div class="bar"><div class="fill" style="width: 90%"></div></div></li>
+                    <li><span>Adaptabilité</span><div class="bar"><div class="fill" style="width: 80%"></div></div></li>
+                </ul>
+            </div>
+            <div class="skills-block hard">
+                <h3>Hard Skills</h3>
+                <ul class="bars">
+                    <li><span>HTML</span><div class="bar"><div class="fill" style="width: 90%"></div></div></li>
+                    <li><span>CSS</span><div class="bar"><div class="fill" style="width: 85%"></div></div></li>
+                    <li><span>JavaScript</span><div class="bar"><div class="fill" style="width: 70%"></div></div></li>
+                    <li><span>VS Code</span><div class="bar"><div class="fill" style="width: 80%"></div></div></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact">
+        <h2>Vous avez un projet en tête ?</h2>
+        <p class="subtitle">N'hésitez pas à me contacter</p>
+        
+        <div class="contact-grid">
+            <form id="contactForm" class="contact-form">
+                <div class="form-row">
+                    <input type="text" id="prenom" placeholder="Votre prénom" required>
+                    <input type="text" id="nom" placeholder="Votre nom" required>
+                </div>
+                <input type="text" id="sujet" placeholder="Votre sujet" required>
+                <textarea id="message" placeholder="Écrivez votre message..." rows="6" required></textarea>
+                <button type="submit" class="btn">Envoyer</button>
+                <p id="formMessage" class="form-message"></p>
+            </form>
+            
+        <div class="contact-aside"></div>
+        </div>
+</section>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>Designed by Moussa with HTML, CSS & JS</p>
+        <p>Tous droits réservés - 2025</p>
+    </footer>
+
+    <script src="portfolio.js"></script>
+</body>
+</html>
